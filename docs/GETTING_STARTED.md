@@ -34,3 +34,11 @@ python build_windows_gui.py
 [原版 R8.1.2 发布说明](../source/发布说明/R8.1.2_自动开启Workbench服务与连接.md) · [文件核验记录](release_inventory.json)
 
 原版记录显示当前 2024 R2 单一 Workbench 会话连接通过，275 项 Python 测试通过，223 项 Go 测试通过、3 项跳过。未重启 WB 进行第二轮冷启动，也没有执行网格划分或求解。本次仓库同步没有重新完成这些实机操作。
+
+---
+
+## MF Engineering Suite
+
+[AutoMesh · 网格诊断](https://github.com/1463503175-pixel/AutoMesh) · [AutoFluent · 流场分析](https://github.com/1463503175-pixel/AutoFluent) · [MF · 一体化工作台](https://github.com/1463503175-pixel/MF)
+
+三个产品独立发布，版本号、安装包和运行依赖不可混用。
